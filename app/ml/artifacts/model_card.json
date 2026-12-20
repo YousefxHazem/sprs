@@ -1,0 +1,317 @@
+{
+  "model": "XGBoost",
+  "trained_at": "2026-10-15T19:33:33+00:00",
+  "dataset": "Open University Learning Analytics Dataset (OULAD) on a 15-week timeline, snapshots at the end of weeks 3, 5, 7, 9, 11 and 13",
+  "target": "at risk = final result Fail or Withdrawn",
+  "train_presentations": [
+    "2013B",
+    "2013J",
+    "2014B"
+  ],
+  "test_presentation": "2014J",
+  "train_size": 98455,
+  "test_size": 48812,
+  "cross_validation": {
+    "Logistic Regression": {
+      "roc_auc": 0.8948,
+      "f1": 0.7576,
+      "precision": 0.8389,
+      "recall": 0.6907,
+      "accuracy": 0.8255
+    },
+    "Logistic Regression (class weights)": {
+      "roc_auc": 0.895,
+      "f1": 0.7668,
+      "precision": 0.7767,
+      "recall": 0.7573,
+      "accuracy": 0.8181
+    },
+    "Logistic Regression (SMOTE)": {
+      "roc_auc": 0.8949,
+      "f1": 0.7669,
+      "precision": 0.7763,
+      "recall": 0.7578,
+      "accuracy": 0.8181
+    },
+    "Decision Tree": {
+      "roc_auc": 0.882,
+      "f1": 0.7384,
+      "precision": 0.8436,
+      "recall": 0.657,
+      "accuracy": 0.8162
+    },
+    "Decision Tree (class weights)": {
+      "roc_auc": 0.8826,
+      "f1": 0.7532,
+      "precision": 0.7748,
+      "recall": 0.7334,
+      "accuracy": 0.81
+    },
+    "Decision Tree (SMOTE)": {
+      "roc_auc": 0.8802,
+      "f1": 0.7506,
+      "precision": 0.7564,
+      "recall": 0.7457,
+      "accuracy": 0.8042
+    },
+    "Random Forest": {
+      "roc_auc": 0.8989,
+      "f1": 0.7562,
+      "precision": 0.8537,
+      "recall": 0.6788,
+      "accuracy": 0.8272
+    },
+    "Random Forest (class weights)": {
+      "roc_auc": 0.8991,
+      "f1": 0.7704,
+      "precision": 0.7886,
+      "recall": 0.753,
+      "accuracy": 0.8227
+    },
+    "Random Forest (SMOTE)": {
+      "roc_auc": 0.8992,
+      "f1": 0.77,
+      "precision": 0.7925,
+      "recall": 0.7489,
+      "accuracy": 0.8233
+    },
+    "XGBoost": {
+      "roc_auc": 0.9017,
+      "f1": 0.7652,
+      "precision": 0.8467,
+      "recall": 0.698,
+      "accuracy": 0.8308
+    },
+    "XGBoost (class weights)": {
+      "roc_auc": 0.9016,
+      "f1": 0.7747,
+      "precision": 0.7805,
+      "recall": 0.7689,
+      "accuracy": 0.8233
+    },
+    "XGBoost (SMOTE)": {
+      "roc_auc": 0.901,
+      "f1": 0.7737,
+      "precision": 0.8009,
+      "recall": 0.7483,
+      "accuracy": 0.8271
+    }
+  },
+  "cross_validation_by_week": {
+    "3": {
+      "accuracy": 0.7437,
+      "roc_auc": 0.8069,
+      "recall": 0.6093
+    },
+    "5": {
+      "accuracy": 0.7795,
+      "roc_auc": 0.8478,
+      "recall": 0.6331
+    },
+    "7": {
+      "accuracy": 0.8242,
+      "roc_auc": 0.892,
+      "recall": 0.6915
+    },
+    "9": {
+      "accuracy": 0.8599,
+      "roc_auc": 0.9232,
+      "recall": 0.7365
+    },
+    "11": {
+      "accuracy": 0.89,
+      "roc_auc": 0.9449,
+      "recall": 0.7771
+    },
+    "13": {
+      "accuracy": 0.9063,
+      "roc_auc": 0.9576,
+      "recall": 0.7975
+    }
+  },
+  "test": {
+    "roc_auc": 0.8811,
+    "f1": 0.7112,
+    "precision": 0.7457,
+    "recall": 0.6797,
+    "accuracy": 0.8183,
+    "confusion_matrix": [
+      [
+        29018,
+        3724
+      ],
+      [
+        5147,
+        10923
+      ]
+    ],
+    "by_week": {
+      "3": {
+        "roc_auc": 0.7677,
+        "accuracy": 0.7222,
+        "recall": 0.605
+      },
+      "5": {
+        "roc_auc": 0.8205,
+        "accuracy": 0.7557,
+        "recall": 0.6449
+      },
+      "7": {
+        "roc_auc": 0.8723,
+        "accuracy": 0.8169,
+        "recall": 0.6732
+      },
+      "9": {
+        "roc_auc": 0.9101,
+        "accuracy": 0.8513,
+        "recall": 0.7163
+      },
+      "11": {
+        "roc_auc": 0.9281,
+        "accuracy": 0.8798,
+        "recall": 0.7218
+      },
+      "13": {
+        "roc_auc": 0.9509,
+        "accuracy": 0.9069,
+        "recall": 0.7756
+      }
+    }
+  },
+  "risk_bands": {
+    "low_below": 0.4,
+    "high_from": 0.75
+  },
+  "band_check_on_test": {
+    "low": {
+      "students": 31320,
+      "actual_at_risk_rate": 0.1291
+    },
+    "medium": {
+      "students": 7575,
+      "actual_at_risk_rate": 0.4726
+    },
+    "high": {
+      "students": 9917,
+      "actual_at_risk_rate": 0.8519
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "submission_rate",
+      "label": "Assessments submitted",
+      "importance": 0.372
+    },
+    {
+      "feature": "recent_clicks_vs_class",
+      "label": "Recent LMS activity compared with classmates",
+      "importance": 0.17
+    },
+    {
+      "feature": "inactive_recent_weeks",
+      "label": "Recent inactive weeks",
+      "importance": 0.1189
+    },
+    {
+      "feature": "score_vs_class",
+      "label": "Assessment average compared with classmates",
+      "importance": 0.0712
+    },
+    {
+      "feature": "current_week",
+      "label": "Week of the semester",
+      "importance": 0.0493
+    },
+    {
+      "feature": "missed_assessments",
+      "label": "Missed assessments",
+      "importance": 0.0455
+    },
+    {
+      "feature": "marks_earned",
+      "label": "Marks earned so far",
+      "importance": 0.0341
+    },
+    {
+      "feature": "avg_score",
+      "label": "Assessment average",
+      "importance": 0.0314
+    },
+    {
+      "feature": "late_submissions",
+      "label": "Late submissions",
+      "importance": 0.0158
+    },
+    {
+      "feature": "attendance_vs_class",
+      "label": "Attendance compared with classmates",
+      "importance": 0.0142
+    },
+    {
+      "feature": "credits",
+      "label": "Study load (credits)",
+      "importance": 0.0131
+    },
+    {
+      "feature": "recent_clicks",
+      "label": "LMS activity in the last two weeks",
+      "importance": 0.0126
+    },
+    {
+      "feature": "engagement_trend",
+      "label": "Recent change in LMS activity",
+      "importance": 0.0115
+    },
+    {
+      "feature": "prev_attempts",
+      "label": "Previous attempts at this course",
+      "importance": 0.0105
+    },
+    {
+      "feature": "recent_attendance",
+      "label": "Attendance in the last two weeks",
+      "importance": 0.009
+    },
+    {
+      "feature": "avg_weekly_clicks",
+      "label": "LMS activity",
+      "importance": 0.0061
+    },
+    {
+      "feature": "clicks_vs_class",
+      "label": "LMS activity compared with classmates",
+      "importance": 0.0056
+    },
+    {
+      "feature": "attendance_rate",
+      "label": "Attendance",
+      "importance": 0.0047
+    },
+    {
+      "feature": "active_weeks_share",
+      "label": "Weeks with LMS activity",
+      "importance": 0.0047
+    }
+  ],
+  "features": [
+    "attendance_rate",
+    "avg_weekly_clicks",
+    "engagement_trend",
+    "inactive_recent_weeks",
+    "avg_score",
+    "submission_rate",
+    "late_submissions",
+    "missed_assessments",
+    "prev_attempts",
+    "credits",
+    "current_week",
+    "marks_earned",
+    "active_weeks_share",
+    "recent_clicks",
+    "recent_attendance",
+    "clicks_vs_class",
+    "score_vs_class",
+    "attendance_vs_class",
+    "recent_clicks_vs_class"
+  ]
+}

@@ -1,0 +1,18 @@
+# Secrets: never upload these
+.env
+**/.env
+!**/.env.example
+!**/.env.portable
+# Bundled runtimes and libraries (too big for git; ship them in the ready-to-run zip on GitHub Releases)
+runtime/
+runtime-windows/
+app/web/vendor/
+app/web/node_modules/
+# Local data and logs
+app/web/database/database.sqlite
+app/web/storage/logs/*.log
+app/web/storage/framework/views/*.php
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,24 @@
+SPRS - Student Performance Prediction and Recommendation System
+Designed and built by Yousef Hazem Abdulwahed
+
+Everything SPRS needs is already inside this folder. Nothing to install, no commands to type.
+
+MAC (Apple Silicon)
+  Open the "Start Here" folder and double-click "Start on Mac".
+  If macOS says it cannot be opened: System Settings > Privacy & Security > Open Anyway,
+  then double-click it again. To stop SPRS, close the Terminal window.
+
+WINDOWS
+  Open the "Start Here" folder and double-click "Start on Windows".
+  If Windows says "Windows protected your PC": More info > Run anyway.
+  To stop SPRS, double-click "Stop on Windows".
+  Tip: keep the SPRS folder in a short place such as C:\SPRS.
+
+The first start takes about a minute, then the browser opens SPRS by itself.
+Before a demo, double-click "Reset Demo on Mac" or "Reset Demo on Windows" once so all dates start from today.
+
+Demo accounts (all passwords are: password)
+  Administrator  yousef@sprs.test  (Yousef Hazem)
+  Advisor        huda.almansoori@sprs.test
+  Instructor     amal.alsadah@sprs.test
+  Student        20233197544  (a student ID)

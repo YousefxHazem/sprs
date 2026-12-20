@@ -1,0 +1,1 @@
+@include('errors.layout', ['code' => '403', 'title' => 'Not your page', 'text' => 'This page belongs to another role or to students who are not in your care. If you think you should see it, ask the administrator.'])

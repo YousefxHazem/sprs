@@ -1,0 +1,79 @@
+{
+  "node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-400-normal.woff": {
+    "file": "assets/bricolage-grotesque-latin-400-normal-D89K-qEP.woff",
+    "src": "node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-400-normal.woff"
+  },
+  "node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-400-normal.woff2": {
+    "file": "assets/bricolage-grotesque-latin-400-normal-A6LyuA6R.woff2",
+    "src": "node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-400-normal.woff2"
+  },
+  "node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-500-normal.woff": {
+    "file": "assets/bricolage-grotesque-latin-500-normal-CV-uA8Lw.woff",
+    "src": "node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-500-normal.woff"
+  },
+  "node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-500-normal.woff2": {
+    "file": "assets/bricolage-grotesque-latin-500-normal-DEDBoLFO.woff2",
+    "src": "node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-500-normal.woff2"
+  },
+  "node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-600-normal.woff": {
+    "file": "assets/bricolage-grotesque-latin-600-normal-Bw0J83-2.woff",
+    "src": "node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-600-normal.woff"
+  },
+  "node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-600-normal.woff2": {
+    "file": "assets/bricolage-grotesque-latin-600-normal-nxTgbNFE.woff2",
+    "src": "node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-600-normal.woff2"
+  },
+  "node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-800-normal.woff": {
+    "file": "assets/bricolage-grotesque-latin-800-normal-Br4b-5gk.woff",
+    "src": "node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-800-normal.woff"
+  },
+  "node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-800-normal.woff2": {
+    "file": "assets/bricolage-grotesque-latin-800-normal-J50vIsBe.woff2",
+    "src": "node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-800-normal.woff2"
+  },
+  "node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff": {
+    "file": "assets/jetbrains-mono-latin-400-normal-6-qcROiO.woff",
+    "src": "node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff"
+  },
+  "node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2": {
+    "file": "assets/jetbrains-mono-latin-400-normal-V6pRDFza.woff2",
+    "src": "node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2"
+  },
+  "node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff": {
+    "file": "assets/jetbrains-mono-latin-500-normal-CJOVTJB7.woff",
+    "src": "node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff"
+  },
+  "node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2": {
+    "file": "assets/jetbrains-mono-latin-500-normal-BWZEU5yA.woff2",
+    "src": "node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-dNoVePla.css",
+    "name": "app",
+    "names": [
+      "app.css"
+    ],
+    "src": "resources/css/app.css",
+    "isEntry": true,
+    "assets": [
+      "assets/bricolage-grotesque-latin-400-normal-A6LyuA6R.woff2",
+      "assets/bricolage-grotesque-latin-400-normal-D89K-qEP.woff",
+      "assets/bricolage-grotesque-latin-500-normal-DEDBoLFO.woff2",
+      "assets/bricolage-grotesque-latin-500-normal-CV-uA8Lw.woff",
+      "assets/bricolage-grotesque-latin-600-normal-nxTgbNFE.woff2",
+      "assets/bricolage-grotesque-latin-600-normal-Bw0J83-2.woff",
+      "assets/bricolage-grotesque-latin-800-normal-J50vIsBe.woff2",
+      "assets/bricolage-grotesque-latin-800-normal-Br4b-5gk.woff",
+      "assets/jetbrains-mono-latin-400-normal-V6pRDFza.woff2",
+      "assets/jetbrains-mono-latin-400-normal-6-qcROiO.woff",
+      "assets/jetbrains-mono-latin-500-normal-BWZEU5yA.woff2",
+      "assets/jetbrains-mono-latin-500-normal-CJOVTJB7.woff"
+    ]
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-y5tUixxm.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  }
+}
