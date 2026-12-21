@@ -1,0 +1,20 @@
+# Run with: docker compose up --build   then open http://localhost:8000 (the first start takes a minute)
+# Demo logins (password "password"): yousef@sprs.test, huda.almansoori@sprs.test, amal.alsadah@sprs.test, student 20233197544
+services:
+  ml:
+    build: ./app/ml
+    environment:
+      SPRS_API_KEY: change-this-shared-secret
+  web:
+    build: ./app/web
+    ports:
+      - "8000:8000"
+    environment:
+      SPRS_SERVICE_URL: http://ml:5001
+      SPRS_API_KEY: change-this-shared-secret
+    volumes:
+      - sprs-data:/data
+    depends_on:
+      - ml
+volumes:
+  sprs-data:

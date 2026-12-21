@@ -1,5 +1,7 @@
 # SPRS: Student Performance Prediction and Recommendation System
 
+[![CI](https://github.com/YousefxHazem/sprs/actions/workflows/ci.yml/badge.svg)](https://github.com/YousefxHazem/sprs/actions/workflows/ci.yml)
+
 Most universities find out a student is struggling when the final grade comes in, and by then it's too late to help. SPRS looks at attendance, LMS activity and marks every week, flags the students who are at risk of failing or dropping out, and tells advisors and instructors why, and what to do about it.
 
 Designed and built by **Yousef Hazem Abdulwahed**.
@@ -13,6 +15,7 @@ Designed and built by **Yousef Hazem Abdulwahed**.
 - **Turning predictions into action.** A rules engine that turns each risk into a task with an owner and a deadline, plus cases, alerts and follow ups.
 - **Security and accountability.** Four roles with their own access, sign in throttling, and an audit log that can't be edited.
 - **Working with real data.** Built on a published research dataset (OULAD) and reshaped to fit a real university semester.
+- **DevOps.** Runs anywhere with Docker and docker compose, and GitHub Actions runs the tests and builds the Docker image on every push.
 - **Easy to run.** A portable build for Mac and Windows with PHP and Python bundled in, so it runs with one click and no internet.
 
 ![Overview dashboard](docs/screenshots/overview.png)
@@ -64,6 +67,16 @@ Demo accounts all use the password `password`:
 | Advisor | huda.almansoori@sprs.test |
 | Instructor | amal.alsadah@sprs.test |
 | Student | 20233197544 |
+
+### With Docker
+
+If you have Docker, run this in the project folder:
+
+```bash
+docker compose up --build
+```
+
+Then open http://localhost:8000. The first start builds the demo data, so give it a minute. The demo accounts are in the table above. Your data is kept in a Docker volume between runs. To use the AI, put your key in a `.env` file next to `docker-compose.yml` (for example `ANTHROPIC_API_KEY=...`). The file is never uploaded.
 
 ## Running from the source code
 
